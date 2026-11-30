@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.7](https://github.com/this-is-tobi/tools/compare/gh-runner-v1.13.6...gh-runner-v1.13.7) (2026-11-30)
+
+
+### Dependencies
+
+* **deps:** update mise toolchain ([d9e9744](https://github.com/this-is-tobi/tools/commit/d9e9744a1caa037bcb312d0e8ced0b67a591b682))
+
 ## [1.13.6](https://github.com/this-is-tobi/tools/compare/gh-runner-v1.13.5...gh-runner-v1.13.6) (2026-11-23)
 
 
