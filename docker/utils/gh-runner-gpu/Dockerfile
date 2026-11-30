@@ -5,7 +5,7 @@
 # moment one copy was edited without the other. Pinned by digest like any other
 # base: Renovate opens the bump once a new gh-runner is released, and that bump
 # is what releases this image with it.
-ARG BASE_IMAGE=ghcr.io/this-is-tobi/tools/gh-runner:1.13.6@sha256:904b5405289663f8bb87a115277657efed1edc0f7284687ec76e6fc180c40d50
+ARG BASE_IMAGE=ghcr.io/this-is-tobi/tools/gh-runner:1.13.7@sha256:5bb5ca8fd28e19b846c9d0f439b876843a43821e677be6d56357d3cd4f9fb67b
 
 FROM ${BASE_IMAGE} AS build
 
