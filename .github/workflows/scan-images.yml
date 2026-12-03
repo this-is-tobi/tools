@@ -71,7 +71,7 @@ jobs:
     name: Scan ${{ matrix.name }}
     needs: matrix
     if: ${{ needs.matrix.outputs.names != '[]' }}
-    uses: this-is-tobi/github-workflows/.github/workflows/scan-trivy.yml@4d73e676686b83489f09dcd2a555edc6d4f6c3b3 # v0
+    uses: this-is-tobi/github-workflows/.github/workflows/scan-trivy.yml@00ad4c6ee177823513a3e63efc3848343de3b9cf # v0
     permissions:
       contents: read
       packages: read
