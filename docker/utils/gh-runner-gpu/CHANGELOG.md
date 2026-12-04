@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.20](https://github.com/this-is-tobi/tools/compare/gh-runner-gpu-v1.10.19...gh-runner-gpu-v1.10.20) (2026-12-04)
+
+
+### Dependencies
+
+* **deps:** update ghcr.io/this-is-tobi/tools/gh-runner base image to v1.13.8 ([5bd1027](https://github.com/this-is-tobi/tools/commit/5bd1027f9f6138131fccbf5dd43f0611e5556f9b))
+
 ## [1.10.19](https://github.com/this-is-tobi/tools/compare/gh-runner-gpu-v1.10.18...gh-runner-gpu-v1.10.19) (2026-11-30)
 
 
