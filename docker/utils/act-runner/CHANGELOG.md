@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.9](https://github.com/this-is-tobi/tools/compare/act-runner-v2.2.8...act-runner-v2.2.9) (2026-12-04)
+
+
+### Dependencies
+
+* **deps:** update dependency ansible to v15 ([4bb472d](https://github.com/this-is-tobi/tools/commit/4bb472d76fd5c0fe0778b549cb996caa061c160f))
+* **deps:** update docker.io/ubuntu base image to a8417de ([fbe2fc4](https://github.com/this-is-tobi/tools/commit/fbe2fc43b6b895d51dd436b45ec5a61bb0767316))
+
 ## [2.2.8](https://github.com/this-is-tobi/tools/compare/act-runner-v2.2.7...act-runner-v2.2.8) (2026-11-30)
 
 
