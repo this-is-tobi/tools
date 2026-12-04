@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.8](https://github.com/this-is-tobi/tools/compare/gh-runner-v1.13.7...gh-runner-v1.13.8) (2026-12-04)
+
+
+### Dependencies
+
+* **deps:** update dependency ansible to v15 ([4bb472d](https://github.com/this-is-tobi/tools/commit/4bb472d76fd5c0fe0778b549cb996caa061c160f))
+
 ## [1.13.7](https://github.com/this-is-tobi/tools/compare/gh-runner-v1.13.6...gh-runner-v1.13.7) (2026-11-30)
 
 
