@@ -224,6 +224,17 @@ vulnerabilities:
   paths:
   - "**/.local/share/mise/installs/aqua-scaleway-scaleway-cli/**"
 
+- id: CVE-2026-137199
+  statement: >-
+    cross-spawn 7.0.3 in the npm bundled with the node20 that the
+    actions-runner base image of the runner images ships under externals/. The
+    flaw is command injection when spawning batch files on Windows; these
+    images are Linux, which the advisory lists as unaffected. Fixed in
+    cross-spawn 7.1.0; only a new actions/runner release changes this copy.
+  expired_at: 2027-01-12
+  paths:
+  - "**/externals/node20/lib/node_modules/npm/node_modules/cross-spawn/**"
+
 # tldr is installed as its 1.0.0-alpha release. Its findings are
 # listed together so removing the tool from dev removes them all.
 - id: CVE-2022-23806
