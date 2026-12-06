@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.12](https://github.com/this-is-tobi/tools/compare/backup-v1.4.11...backup-v1.4.12) (2026-12-06)
+
+
+### Dependencies
+
+* **deps:** update postgres docker tag to v19 ([d32a4d1](https://github.com/this-is-tobi/tools/commit/d32a4d14ec85bdfdaa0f5aa73db85eca0bb57b7d))
+
 ## [1.4.11](https://github.com/this-is-tobi/tools/compare/backup-v1.4.10...backup-v1.4.11) (2026-12-04)
 
 
