@@ -5,7 +5,7 @@ ARG BASE_IMAGE=docker.io/ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415
 # release assets, nothing else. Pinned by digest, so the binary is fixed by
 # this file rather than by whatever an install script serves at build time,
 # and Renovate moves tag and digest together like any other base image.
-ARG MISE_IMAGE=ghcr.io/jdx/mise:2026.11.15@sha256:ef583bc6f3a78e5b07902ffcd3920592163fd2e93a704b4e3ed6bc8753bc8948
+ARG MISE_IMAGE=ghcr.io/jdx/mise:2026.12.4@sha256:4a17663483f4ca51d52fb5cee31ad9bff217ea484f4f20739aea8e08b51c29cd
 
 FROM ${MISE_IMAGE} AS mise
 
