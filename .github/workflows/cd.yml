@@ -24,7 +24,7 @@ jobs:
     # token that can push. A dispatch from another branch would cut releases
     # from unreviewed history, so it only ever runs for main.
     if: ${{ github.ref == 'refs/heads/main' }}
-    uses: this-is-tobi/github-workflows/.github/workflows/release-app.yml@00ad4c6ee177823513a3e63efc3848343de3b9cf # v0
+    uses: this-is-tobi/github-workflows/.github/workflows/release-app.yml@66c1ae4400b5c41f1cb1684ef508bb14516d98e7 # v0
     permissions:
       contents: write
       issues: write
