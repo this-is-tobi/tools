@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.10](https://github.com/this-is-tobi/tools/compare/gh-runner-v1.13.9...gh-runner-v1.13.10) (2026-12-11)
+
+
+### Dependencies
+
+* **deps:** update ghcr.io/actions/actions-runner base image to v2.339.0 ([bc37bf4](https://github.com/this-is-tobi/tools/commit/bc37bf448e0940bbafa2ac67164c1449b0e6ee59))
+
 ## [1.13.9](https://github.com/this-is-tobi/tools/compare/gh-runner-v1.13.8...gh-runner-v1.13.9) (2026-12-07)
 
 
