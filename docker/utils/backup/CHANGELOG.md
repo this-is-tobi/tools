@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.13](https://github.com/this-is-tobi/tools/compare/backup-v1.4.12...backup-v1.4.13) (2026-12-17)
+
+
+### Dependencies
+
+* **deps:** update docker.io/alpine base image to v3.25.1 ([cc56298](https://github.com/this-is-tobi/tools/commit/cc56298e77ef572bea5053ba63e19681da96b395))
+
 ## [1.4.12](https://github.com/this-is-tobi/tools/compare/backup-v1.4.11...backup-v1.4.12) (2026-12-06)
 
 
