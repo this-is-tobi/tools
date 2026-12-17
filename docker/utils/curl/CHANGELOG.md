@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.12](https://github.com/this-is-tobi/tools/compare/curl-v2.0.11...curl-v2.0.12) (2026-12-17)
+
+
+### Dependencies
+
+* **deps:** update docker.io/alpine base image to v3.25.1 ([cc56298](https://github.com/this-is-tobi/tools/commit/cc56298e77ef572bea5053ba63e19681da96b395))
+
 ## [2.0.11](https://github.com/this-is-tobi/tools/compare/curl-v2.0.10...curl-v2.0.11) (2026-12-04)
 
 
