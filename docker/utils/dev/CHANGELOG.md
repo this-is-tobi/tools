@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.7](https://github.com/this-is-tobi/tools/compare/dev-v3.1.6...dev-v3.1.7) (2026-12-20)
+
+
+### Dependencies
+
+* **deps:** update docker.io/debian base image to a6a49c7 ([b0d6377](https://github.com/this-is-tobi/tools/commit/b0d637797851f25e46d44cc9e4d2ba67cd97057c))
+
 ## [3.1.6](https://github.com/this-is-tobi/tools/compare/dev-v3.1.5...dev-v3.1.6) (2026-12-16)
 
 
