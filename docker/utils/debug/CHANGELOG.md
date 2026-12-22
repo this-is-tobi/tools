@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.10](https://github.com/this-is-tobi/tools/compare/debug-v3.1.9...debug-v3.1.10) (2026-12-22)
+
+
+### Dependencies
+
+* **deps:** update docker.io/debian base image to db311a2 ([336f484](https://github.com/this-is-tobi/tools/commit/336f484737c4b6ec4337e663723915bd9bb6e4f3))
+
 ## [3.1.9](https://github.com/this-is-tobi/tools/compare/debug-v3.1.8...debug-v3.1.9) (2026-12-21)
 
 
