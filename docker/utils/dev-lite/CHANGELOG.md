@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.11](https://github.com/this-is-tobi/tools/compare/dev-lite-v1.1.10...dev-lite-v1.1.11) (2026-12-22)
+
+
+### Dependencies
+
+* **deps:** update dotfiles pin to ce7fdee ([1b49a4d](https://github.com/this-is-tobi/tools/commit/1b49a4dc0c70cdd6443dcb2acbf542fcb02ed3ac))
+
 ## [1.1.10](https://github.com/this-is-tobi/tools/compare/dev-lite-v1.1.9...dev-lite-v1.1.10) (2026-12-22)
 
 
