@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.10](https://github.com/this-is-tobi/tools/compare/dev-v3.1.9...dev-v3.1.10) (2026-12-22)
+
+
+### Dependencies
+
+* **deps:** update dotfiles pin to ce7fdee ([1b49a4d](https://github.com/this-is-tobi/tools/commit/1b49a4dc0c70cdd6443dcb2acbf542fcb02ed3ac))
+
 ## [3.1.9](https://github.com/this-is-tobi/tools/compare/dev-v3.1.8...dev-v3.1.9) (2026-12-22)
 
 
