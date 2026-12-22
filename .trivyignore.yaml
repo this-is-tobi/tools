@@ -224,6 +224,20 @@ vulnerabilities:
   paths:
   - "**/.local/share/mise/installs/aqua-scaleway-scaleway-cli/**"
 
+- id: CVE-2026-37236
+  statement: >-
+    grpc-gateway 2.28.0 in operator-sdk 1.42.3, which reaches it through the
+    OpenTelemetry OTLP exporter. The flaw is in ServeMux.ServeHTTP, which lets
+    the X-HTTP-Method-Override header rewrite the request method;
+    operator-sdk links only the package's pattern and conversion helpers, so
+    the vulnerable code is not in the binary. Fixed in grpc-gateway 2.29.0,
+    already on operator-sdk's master; it goes away with their next release. If
+    a newer operator-sdk links ServeMux, this reason no longer holds: delete
+    the entry.
+  expired_at: 2027-01-12
+  paths:
+  - "**/.local/share/mise/installs/operator-sdk/**"
+
 - id: CVE-2026-137199
   statement: >-
     cross-spawn 7.0.3 in the npm bundled with the node20 that the
