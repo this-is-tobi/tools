@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.14](https://github.com/this-is-tobi/tools/compare/backup-v1.4.13...backup-v1.4.14) (2026-12-23)
+
+
+### Dependencies
+
+* **deps:** update dependency hashicorp/vault to v2.2.3 ([969eb19](https://github.com/this-is-tobi/tools/commit/969eb191df01411dc34ff34cf95454686a388bec))
+
 ## [1.4.13](https://github.com/this-is-tobi/tools/compare/backup-v1.4.12...backup-v1.4.13) (2026-12-17)
 
 
