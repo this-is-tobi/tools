@@ -110,7 +110,7 @@ permissions: {}
 
 jobs:
   build:
-    uses: this-is-tobi/github-workflows/.github/workflows/build-docker.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0
+    uses: this-is-tobi/github-workflows/.github/workflows/build-docker.yml@d1b1ad92e9476318ee79a3c06b7f48fadb12dd59 # v0
     permissions:
       packages: write
       contents: read
@@ -136,7 +136,7 @@ jobs:
   attest:
     needs: build
     if: ${{ inputs.PROVENANCE || inputs.SBOM || inputs.SIGN }}
-    uses: this-is-tobi/github-workflows/.github/workflows/attest-docker.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0
+    uses: this-is-tobi/github-workflows/.github/workflows/attest-docker.yml@d1b1ad92e9476318ee79a3c06b7f48fadb12dd59 # v0
     permissions:
       packages: write
       id-token: write
