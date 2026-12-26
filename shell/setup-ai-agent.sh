@@ -24,7 +24,7 @@ COPILOT_CLI_FILE="${HOME}/.copilot/copilot-instructions.md"
 CLAUDE_MARKETPLACE="claude-plugins-official"
 CLAUDE_MARKETPLACE_SOURCE="anthropics/claude-plugins-official"
 CLAUDE_PLUGINS="claude-security superpowers"
-SKILLS="code-review repository-audit commit-message pull-request"
+SKILLS="code-review repository-audit commit-message pull-request speed-up-checks"
 AGENTS="code-reviewer security-auditor refactorer test-writer doc-writer migration-researcher migration-assistant iac-reviewer"
 # Read by one Copilot feature through a VS Code setting, never loaded into every chat
 FEATURE_INSTRUCTIONS="commit-message pull-request code-review"
