@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.11](https://github.com/this-is-tobi/tools/compare/act-runner-v2.2.10...act-runner-v2.2.11) (2026-12-27)
+
+
+### Dependencies
+
+* **deps:** update mise toolchain ([48b4902](https://github.com/this-is-tobi/tools/commit/48b49029eb3f16013f3aae30818ce555b4e8f777))
+
 ## [2.2.10](https://github.com/this-is-tobi/tools/compare/act-runner-v2.2.9...act-runner-v2.2.10) (2026-12-07)
 
 
