@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.13](https://github.com/this-is-tobi/tools/compare/debug-v3.1.12...debug-v3.1.13) (2026-12-27)
+
+
+### Dependencies
+
+* **deps:** update dotfiles pin to bd535ee ([69cc0e4](https://github.com/this-is-tobi/tools/commit/69cc0e4da34a65b2bbbf3c5b9edf95273b34852c))
+
 ## [3.1.12](https://github.com/this-is-tobi/tools/compare/debug-v3.1.11...debug-v3.1.12) (2026-12-23)
 
 
