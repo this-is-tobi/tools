@@ -50,7 +50,7 @@ WORKDIR $HOME
 # image content depend on whatever dotfiles HEAD happens to be at build time,
 # so builds aren't reproducible and a bad dotfiles push reaches every image
 # built after it. Renovate bumps this through the customManager in renovate.json.
-ARG DOTFILES_REF=bd535ee198785e4dbab031b9e57580f849bd16ce
+ARG DOTFILES_REF=7db24aa55f2e477c33c544a1a06cc37652841c92
 # The token is mounted as a build secret rather than passed as a build arg, so it
 # never reaches an image layer or `docker history`. mise resolves `@latest` through
 # the GitHub API, and unauthenticated that is 60 requests/hour shared across every
